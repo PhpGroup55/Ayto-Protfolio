@@ -35,7 +35,7 @@ nav a {
 nav a:hover {
     color: #38bdf8;
 }
-/* Home with background image */
+/* Home  */
 .home {
     height: 100vh;
     background: linear-gradient(rgba(2,6,23,0.7), rgba(2,6,23,0.7));           
@@ -132,6 +132,11 @@ span {
     color: #38bdf8;
 }
 
+.skill-box:hover {
+    background: #1e293b;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
 /* Contact */
 .contact {
     background: #020617;
